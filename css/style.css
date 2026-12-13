@@ -1,1 +1,27 @@
+/* LOGIN AND REGISTER BUTTONS */
 
+.nav-auth {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 0;
+    border-radius: 9px;
+    padding: 11px 18px;
+
+    background: var(--blue);
+    color: white;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s;
+}
